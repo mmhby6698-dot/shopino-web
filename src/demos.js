@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "shabbo",
+    category: "shop",
+    url: "https://mmhby6698-dot.github.io/shabbo-demo/",
+    thumb: "portfolio-shabbo",
+    title: { fa: "شب‌بو؛ گل‌فروشی و دسته‌گل‌سازی، تهران", en: "Shabbo florist and bouquet builder, Tehran" },
+    blurb: { fa: "دسته‌گل‌ساز با شمارش شاخه، پیش‌نمایش زنده، کاغذ کادو و بازهٔ تحویل شمسی.", en: "A bouquet builder with stem counts, a live preview, wrap paper, and Shamsi delivery slots." },
+    alt: { fa: "پیش‌نمایش سایت گل‌فروشی شب‌بو", en: "Preview of the Shabbo florist site" }
+  },
+  {
     id: "laab",
     category: "brand",
     url: "https://mmhby6698-dot.github.io/laab-demo/",
