@@ -14,6 +14,34 @@ export const categories = [
 
 export const demos = [
   {
+    id: "mohrechin",
+    category: "brand",
+    url: "https://mmhby6698-dot.github.io/mohre-chin-demo/",
+    thumb: "portfolio-mohrechin",
+    title: { fa: "مهره‌چین؛ کارگاه جواهر نقره و فیروزه", en: "Mehrchin silver and turquoise jewelry workshop" },
+    blurb: { fa: "ماشین‌حساب سایز انگشتر و سبد سفارش واتساپ؛ کارگاه تیره و دست‌ساز.", en: "A ring-size calculator and a WhatsApp order bag; a dark handmade workshop." },
+    alt: { fa: "پیش‌نمایش سایت کارگاه جواهر مهره‌چین", en: "Preview of the Mehrchin jewelry workshop" }
+  },
+  {
+    id: "damchay",
+    category: "shop",
+    url: "https://mmhby6698-dot.github.io/dam-chay-demo/",
+    thumb: "portfolio-damchay",
+    title: { fa: "دم‌چای؛ شیرینی خانگی و چای، کرمانشاه", en: "Dam-Chay home bakery and tea in Kermanshah" },
+    blurb: { fa: "برنامهٔ پخت هفته، تقویم شمسی تحویل و شمارندهٔ راست‌به‌چپ.", en: "A weekly bake schedule, a Shamsi delivery calendar, and an RTL quantity stepper." },
+    alt: { fa: "پیش‌نمایش سایت شیرینی و چای دم‌چای", en: "Preview of the Dam-Chay bakery and tea shop" }
+  },
+  {
+    id: "sayeroshan",
+    category: "brand",
+    url: "https://mmhby6698-dot.github.io/saye-roshan-demo/",
+    thumb: "portfolio-sayeroshan",
+    title: { fa: "سایه‌روشن؛ بوتیک مانتو و پالتو", en: "Saye-Roshan coat and manteau boutique" },
+    blurb: { fa: "لوک‌بوک بدون چهره؛ جدول سایز، پیشنهاد سایز و سفارش واتساپ.", en: "A lookbook with no faces; a size chart, a size finder, and WhatsApp ordering." },
+    alt: { fa: "پیش‌نمایش سایت بوتیک سایه‌روشن", en: "Preview of the Saye-Roshan boutique" }
+  },
+
+  {
     id: "kooche",
     category: "brand",
     url: "https://mmhby6698-dot.github.io/kooche-streetwear-demo/",
