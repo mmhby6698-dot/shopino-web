@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "seyghal",
+    category: "service",
+    url: "https://mmhby6698-dot.github.io/seyghal-demo/",
+    thumb: "portfolio-seyghal",
+    title: { fa: "صیقل؛ استودیو دیتیلینگ خودرو، مشهد", en: "Seyghal car detailing studio, Mashhad" },
+    blurb: { fa: "تابلوی قیمت بر اساس اندازهٔ ماشین، نوبت ساعتی دو جایگاه با تقویم شمسی و ورود پلاک.", en: "A price board by car size, hourly two-bay booking with Shamsi dates, and plate entry." },
+    alt: { fa: "پیش‌نمایش سایت دیتیلینگ خودرو صیقل", en: "Preview of the Seyghal car detailing site" }
+  },
+  {
     id: "horoofchin",
     category: "service",
     url: "https://mmhby6698-dot.github.io/horoofchin-demo/",
