@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "kafgir",
+    category: "service",
+    url: "https://mmhby6698-dot.github.io/kafgir-demo/",
+    thumb: "portfolio-kafgir",
+    title: { fa: "کفگیر؛ غذای خانگی هفتگی، اصفهان", en: "Kafgir weekly home-cooked meals, Isfahan" },
+    blurb: { fa: "منوی هفته با تاریخ شمسی، ظرفیت هر روز و شمارش معکوس تا مهلت سفارش.", en: "A weekly menu with Shamsi dates, daily capacity, and a countdown to the order cutoff." },
+    alt: { fa: "پیش‌نمایش سایت غذای خانگی کفگیر", en: "Preview of the Kafgir home-cooked food site" }
+  },
+  {
     id: "marze",
     category: "shop",
     url: "https://mmhby6698-dot.github.io/marze-demo/",
