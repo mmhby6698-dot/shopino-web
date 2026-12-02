@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "pihsooz",
+    category: "shop",
+    url: "https://mmhby6698-dot.github.io/pihsooz-demo/",
+    thumb: "portfolio-pihsooz",
+    title: { fa: "پیه‌سوز؛ صابون و شمع دست‌ساز، کاشان", en: "Pihsooz handmade soap and candles, Kashan" },
+    blurb: { fa: "قفسهٔ عمل‌آوری صابون با تاریخ شمسی، پیش‌خرید از هر بچ و حساب ساعت سوختن شمع.", en: "A soap curing shelf with Shamsi dates, pre-orders from each batch, and a candle burn-time calculator." },
+    alt: { fa: "پیش‌نمایش سایت صابون و شمع پیه‌سوز", en: "Preview of the Pihsooz soap and candle site" }
+  },
+  {
     id: "shabbo",
     category: "shop",
     url: "https://mmhby6698-dot.github.io/shabbo-demo/",
