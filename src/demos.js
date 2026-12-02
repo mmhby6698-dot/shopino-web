@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "derang",
+    category: "service",
+    url: "https://mmhby6698-dot.github.io/derang-demo/",
+    thumb: "portfolio-derang",
+    title: { fa: "درنگ؛ استودیو یوگا و پیلاتس، رشت", en: "Derang yoga and Pilates studio, Rasht" },
+    blurb: { fa: "تنفس‌سنج زنده، برنامهٔ هفتگی با تاریخ شمسی و ظرفیت هر کلاس، و محاسبهٔ خودکار به‌صرفه‌ترین بسته.", en: "A live breathing pacer, a weekly timetable with Shamsi dates and live seat counts, and automatic best-package pricing." },
+    alt: { fa: "پیش‌نمایش سایت استودیو یوگا و پیلاتس درنگ", en: "Preview of the Derang yoga and Pilates studio" }
+  },
+  {
     id: "seyghal",
     category: "service",
     url: "https://mmhby6698-dot.github.io/seyghal-demo/",
