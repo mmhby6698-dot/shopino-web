@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "tarkband",
+    category: "service",
+    url: "https://mmhby6698-dot.github.io/tarkband-demo/",
+    thumb: "portfolio-tarkband",
+    title: { fa: "ترک‌بند؛ تعمیر و کرایهٔ دوچرخه، یزد", en: "Tarkband bicycle repair and rental, Yazd" },
+    blurb: { fa: "عیب‌یاب تعمیر با برآورد هزینه و ساعت تحویل، و رزرو کرایه با موجودی هر روز شمسی.", en: "A repair estimator with cost and ready time, plus rentals with per-day stock on Shamsi dates." },
+    alt: { fa: "پیش‌نمایش سایت تعمیر و کرایهٔ دوچرخه ترک‌بند", en: "Preview of the Tarkband bicycle repair and rental site" }
+  },
+  {
     id: "derang",
     category: "service",
     url: "https://mmhby6698-dot.github.io/derang-demo/",
