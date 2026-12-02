@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "horoofchin",
+    category: "service",
+    url: "https://mmhby6698-dot.github.io/horoofchin-demo/",
+    thumb: "portfolio-horoofchin",
+    title: { fa: "حروف‌چین؛ چاپخانه و سفارش آنلاین چاپ، تهران", en: "Horoofchin print shop and online print orders, Tehran" },
+    blurb: { fa: "ماشین‌حساب قیمت چاپ با تاریخ تحویل شمسی و بررسی کیفیت فایل با حاشیهٔ برش.", en: "A print price calculator with Shamsi delivery dates and a file-resolution check with bleed." },
+    alt: { fa: "پیش‌نمایش سایت چاپخانهٔ حروف‌چین", en: "Preview of the Horoofchin print shop site" }
+  },
+  {
     id: "pihsooz",
     category: "shop",
     url: "https://mmhby6698-dot.github.io/pihsooz-demo/",
