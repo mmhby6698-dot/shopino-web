@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "laab",
+    category: "brand",
+    url: "https://mmhby6698-dot.github.io/laab-demo/",
+    thumb: "portfolio-laab",
+    title: { fa: "لعاب؛ کارگاه سفال و سرامیک، لالجین", en: "Laab pottery and ceramics workshop, Lalejin" },
+    blurb: { fa: "لعاب‌ساز با پیش‌نمایش زنده، قطعه‌های یکتا و رزرو کلاس چرخ با جای خالی.", en: "A glaze builder with a live preview, one-of-a-kind pieces, and wheel-class booking with open seats." },
+    alt: { fa: "پیش‌نمایش سایت کارگاه سفال لعاب", en: "Preview of the Laab pottery workshop" }
+  },
+  {
     id: "kafgir",
     category: "service",
     url: "https://mmhby6698-dot.github.io/kafgir-demo/",
