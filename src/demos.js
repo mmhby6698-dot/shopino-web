@@ -14,6 +14,15 @@ export const categories = [
 
 export const demos = [
   {
+    id: "marze",
+    category: "shop",
+    url: "https://mmhby6698-dot.github.io/marze-demo/",
+    thumb: "portfolio-marze",
+    title: { fa: "مرزه؛ عطاری و دمنوش‌ساز، شیراز", en: "Marze herbal shop and blend builder, Shiraz" },
+    blurb: { fa: "دمنوش‌ساز با برچسب زنده، فیلتر طبع و تقویم برداشت شمسی.", en: "A herbal-blend builder with a live label, a warm/cool filter, and a Shamsi harvest calendar." },
+    alt: { fa: "پیش‌نمایش سایت عطاری مرزه", en: "Preview of the Marze herbal shop" }
+  },
+  {
     id: "mohrechin",
     category: "brand",
     url: "https://mmhby6698-dot.github.io/mohre-chin-demo/",
